@@ -1,0 +1,66 @@
+remediation_id,source_type,source_id,opened_date,target_date,status,risk_level,owner,corrective_action,preventive_action,effectiveness_check_due
+REM-001,UAT Defect,UAT-142,2026-01-25,2026-02-07,Open,Low,Law Ops Lead,Correct report logic,Add dashboard alert,2026-02-16
+REM-002,Audit,AUD-0165,2026-01-29,2026-03-13,In Progress,Medium,Production Support,Fix role mapping,Add validation check,2026-03-22
+REM-003,Compliance Review,UAT-132,2026-05-09,2026-05-19,Blocked,Medium,Operations Lead,Escalate vendor issue,Add dashboard alert,2026-06-07
+REM-004,Incident,INC-050,2026-05-04,2026-06-01,In Progress,Medium,IAM Specialist,Revise UAT criteria,Update training guide,2026-06-25
+REM-005,Change,CHG-054,2026-03-11,2026-04-13,Complete,Medium,Training Coordinator,Escalate vendor issue,Update training guide,2026-04-24
+REM-006,Compliance Review,UAT-054,2026-02-06,2026-02-20,In Progress,Critical,IAM Specialist,Update SOP,Require approval checkpoint,2026-03-11
+REM-007,Change,CHG-082,2026-01-16,2026-02-16,Complete,Medium,Data Analyst,Escalate vendor issue,Require approval checkpoint,2026-02-27
+REM-008,Incident,INC-038,2026-03-03,2026-04-01,Complete,Low,Production Support,Improve audit evidence capture,Require approval checkpoint,2026-04-17
+REM-009,UAT Defect,UAT-058,2026-06-07,2026-07-11,Open,Low,Production Support,Revise UAT criteria,Create KB article,2026-08-07
+REM-010,UAT Defect,UAT-107,2026-02-15,2026-03-10,In Progress,Critical,Law Ops Lead,Update SOP,Add validation check,2026-03-25
+REM-011,UAT Defect,UAT-093,2026-02-01,2026-03-16,Complete,Medium,Production Support,Escalate vendor issue,Create KB article,2026-04-07
+REM-012,Change,CHG-074,2026-04-20,2026-05-27,Open,Medium,Operations Lead,Fix role mapping,Add dashboard alert,2026-06-17
+REM-013,Incident,INC-007,2026-04-16,2026-05-01,In Progress,Medium,IAM Specialist,Update SOP,Add dashboard alert,2026-05-17
+REM-014,Compliance Review,UAT-050,2026-02-03,2026-03-12,Complete,Low,Business Analyst,Add training module,Create recurring audit,2026-04-05
+REM-015,Audit,AUD-0070,2026-04-05,2026-04-29,Complete,High,Business Analyst,Add training module,Require approval checkpoint,2026-05-17
+REM-016,Incident,INC-067,2026-01-18,2026-01-31,In Progress,High,Training Coordinator,Revise UAT criteria,Create recurring audit,2026-02-10
+REM-017,Incident,INC-029,2026-02-23,2026-04-01,Complete,High,Business Analyst,Correct report logic,Update training guide,2026-04-10
+REM-018,Change,CHG-062,2026-02-17,2026-02-23,In Progress,High,Compliance Analyst,Improve audit evidence capture,Update training guide,2026-03-21
+REM-019,Compliance Review,UAT-078,2026-04-12,2026-04-28,Open,High,Law Ops Lead,Fix role mapping,Create KB article,2026-05-09
+REM-020,Incident,INC-027,2026-04-03,2026-04-16,Open,Low,Business Analyst,Update SOP,Add validation check,2026-05-08
+REM-021,UAT Defect,UAT-028,2026-01-25,2026-02-11,Open,High,Operations Lead,Correct report logic,Add validation check,2026-02-26
+REM-022,Change,CHG-086,2026-01-31,2026-02-24,Open,Low,Business Analyst,Add training module,Create recurring audit,2026-03-21
+REM-023,Incident,INC-004,2026-03-03,2026-03-30,Open,High,Production Support,Add training module,Add dashboard alert,2026-04-17
+REM-024,Incident,INC-031,2026-05-23,2026-07-06,Complete,Low,Operations Lead,Add training module,Create recurring audit,2026-08-04
+REM-025,Incident,INC-116,2026-03-28,2026-04-12,Complete,Low,Business Analyst,Fix role mapping,Require approval checkpoint,2026-05-11
+REM-026,UAT Defect,UAT-048,2026-04-18,2026-05-30,Blocked,Critical,Compliance Analyst,Improve audit evidence capture,Add dashboard alert,2026-06-18
+REM-027,UAT Defect,UAT-059,2026-03-10,2026-04-16,Blocked,High,IAM Specialist,Update SOP,Update training guide,2026-04-26
+REM-028,Compliance Review,UAT-093,2026-02-18,2026-03-26,Complete,Medium,Operations Lead,Update SOP,Add dashboard alert,2026-04-17
+REM-029,Change,CHG-059,2026-04-23,2026-05-16,Complete,Medium,Data Analyst,Fix role mapping,Require approval checkpoint,2026-06-05
+REM-030,Audit,AUD-0220,2026-05-04,2026-05-21,Open,High,Data Analyst,Escalate vendor issue,Add dashboard alert,2026-06-02
+REM-031,Change,CHG-051,2026-05-20,2026-05-31,Blocked,High,Business Analyst,Update SOP,Create recurring audit,2026-06-19
+REM-032,UAT Defect,UAT-017,2026-02-10,2026-02-25,In Progress,Low,Law Ops Lead,Add training module,Update training guide,2026-03-07
+REM-033,Incident,INC-036,2026-05-03,2026-06-08,Complete,High,Production Support,Improve audit evidence capture,Create KB article,2026-06-27
+REM-034,Audit,AUD-0104,2026-05-16,2026-06-28,Deferred,Medium,Compliance Analyst,Improve audit evidence capture,Update training guide,2026-07-08
+REM-035,Change,CHG-064,2026-03-20,2026-04-25,In Progress,Critical,Operations Lead,Update SOP,Create KB article,2026-05-03
+REM-036,Change,CHG-023,2026-05-22,2026-05-28,In Progress,High,Compliance Analyst,Revise UAT criteria,Require approval checkpoint,2026-06-23
+REM-037,Change,CHG-064,2026-02-03,2026-03-13,Complete,Low,Data Analyst,Correct report logic,Require approval checkpoint,2026-03-28
+REM-038,Compliance Review,UAT-140,2026-04-12,2026-05-21,Open,High,Training Coordinator,Update SOP,Update training guide,2026-06-11
+REM-039,Audit,AUD-0118,2026-04-21,2026-05-24,Open,Low,Production Support,Escalate vendor issue,Create recurring audit,2026-06-15
+REM-040,UAT Defect,UAT-100,2026-02-18,2026-03-14,Complete,Low,Data Analyst,Escalate vendor issue,Require approval checkpoint,2026-04-11
+REM-041,Compliance Review,UAT-122,2026-06-10,2026-07-15,Complete,Low,Operations Lead,Correct report logic,Add dashboard alert,2026-08-06
+REM-042,Compliance Review,UAT-091,2026-04-21,2026-06-04,Complete,Medium,Operations Lead,Update SOP,Require approval checkpoint,2026-06-12
+REM-043,Incident,INC-104,2026-04-18,2026-05-15,Complete,Low,IAM Specialist,Correct report logic,Add validation check,2026-06-04
+REM-044,Audit,AUD-0090,2026-04-16,2026-05-17,Open,Low,Law Ops Lead,Escalate vendor issue,Add dashboard alert,2026-06-11
+REM-045,Change,CHG-015,2026-01-31,2026-02-24,In Progress,Low,IAM Specialist,Update SOP,Update training guide,2026-03-24
+REM-046,UAT Defect,UAT-108,2026-06-09,2026-07-16,In Progress,High,Operations Lead,Revise UAT criteria,Update training guide,2026-08-10
+REM-047,UAT Defect,UAT-026,2026-04-07,2026-05-18,Complete,Low,Law Ops Lead,Revise UAT criteria,Update training guide,2026-06-10
+REM-048,Audit,AUD-0077,2026-02-26,2026-04-11,In Progress,Medium,Data Analyst,Escalate vendor issue,Add validation check,2026-05-05
+REM-049,Incident,INC-007,2026-03-29,2026-04-19,In Progress,Medium,Law Ops Lead,Add training module,Create KB article,2026-04-28
+REM-050,Compliance Review,UAT-087,2026-02-08,2026-03-22,In Progress,Medium,Data Analyst,Correct report logic,Create recurring audit,2026-04-09
+REM-051,Change,CHG-039,2026-04-02,2026-05-09,Blocked,Medium,Law Ops Lead,Correct report logic,Update training guide,2026-05-24
+REM-052,Compliance Review,UAT-141,2026-05-26,2026-06-29,In Progress,Low,Compliance Analyst,Add training module,Update training guide,2026-07-12
+REM-053,UAT Defect,UAT-137,2026-03-24,2026-05-08,Complete,High,Training Coordinator,Add training module,Create KB article,2026-06-04
+REM-054,Change,CHG-047,2026-05-28,2026-06-14,Blocked,Low,Production Support,Improve audit evidence capture,Update training guide,2026-07-04
+REM-055,Audit,AUD-0053,2026-01-31,2026-03-17,Complete,Medium,Production Support,Escalate vendor issue,Create recurring audit,2026-04-01
+REM-056,Compliance Review,UAT-062,2026-03-16,2026-04-15,Open,Low,Law Ops Lead,Improve audit evidence capture,Add dashboard alert,2026-05-06
+REM-057,UAT Defect,UAT-109,2026-06-07,2026-07-09,Complete,Low,Compliance Analyst,Revise UAT criteria,Create recurring audit,2026-07-16
+REM-058,Audit,AUD-0046,2026-03-27,2026-05-06,Complete,Low,Data Analyst,Improve audit evidence capture,Add validation check,2026-05-14
+REM-059,Change,CHG-039,2026-04-05,2026-05-18,Complete,Critical,Training Coordinator,Revise UAT criteria,Create KB article,2026-06-15
+REM-060,Change,CHG-031,2026-04-26,2026-05-09,Open,High,Business Analyst,Add training module,Create KB article,2026-06-03
+REM-061,Compliance Review,UAT-024,2026-03-20,2026-04-25,In Progress,Low,IAM Specialist,Revise UAT criteria,Require approval checkpoint,2026-05-25
+REM-062,UAT Defect,UAT-056,2026-03-16,2026-04-17,In Progress,Low,Production Support,Correct report logic,Update training guide,2026-05-02
+REM-063,Compliance Review,UAT-137,2026-01-29,2026-03-06,In Progress,Critical,IAM Specialist,Add training module,Update training guide,2026-03-28
+REM-064,Incident,INC-047,2026-03-27,2026-04-10,Complete,Medium,Production Support,Update SOP,Create KB article,2026-05-06
+REM-065,Change,CHG-033,2026-01-28,2026-02-17,Complete,Medium,IAM Specialist,Improve audit evidence capture,Create KB article,2026-02-27

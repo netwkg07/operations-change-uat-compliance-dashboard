@@ -1,0 +1,121 @@
+ticket_id,opened_date,resolved_date,priority,category,business_area,product_line,status,sla_met,resolution_hours,root_cause,resolution_summary,kb_article_created,owner
+INC-001,2026-02-11T07:00:00,2026-02-13,P3,Data Quality,Security,Operations Dashboard,Closed,No,52,Unclear SOP,Corrected report logic,No,Data Analyst
+INC-002,2026-05-10T14:00:00,2026-05-10,P2,Audit Evidence Missing,Compliance,Agreement Portal,Closed,Yes,8,Data sync delay,Reprocessed workflow item,No,Production Support
+INC-003,2026-04-20T09:00:00,2026-04-24,P4,Audit Evidence Missing,IT Support,Agreement Portal,Closed,Yes,88,Change release defect,Updated SOP,No,Production Support
+INC-004,2026-05-21T15:00:00,2026-05-22,P3,Integration Issue,Compliance,Contract Review Queue,Closed,Yes,30,Configuration drift,Refreshed data sync,Yes,Business Analyst
+INC-005,2026-03-10T12:00:00,2026-03-12,P3,Data Quality,Law,Access Request Form,Closed,Yes,41,Data sync delay,Updated SOP,No,Production Support
+INC-006,2026-01-28T13:00:00,2026-01-29,P3,Report Error,Sales,Reporting Data Mart,Closed,Yes,12,Unclear SOP,Escalated to support team,No,Production Support
+INC-007,2026-05-20T07:00:00,2026-05-22,P3,Access Issue,Compliance,Audit Evidence Library,Open,No,41,User error,Escalated to support team,Yes,Data Analyst
+INC-008,2026-01-24T11:00:00,2026-01-25,P2,Report Error,Sales,Audit Evidence Library,Open,Yes,21,Vendor dependency,Refreshed data sync,No,IAM Specialist
+INC-009,2026-06-08T19:00:00,2026-06-10,P3,Audit Evidence Missing,Customer Success,Operations Dashboard,Resolved,Yes,52,Vendor dependency,Published KB article,Yes,Business Analyst
+INC-010,2026-04-12T08:00:00,2026-04-14,P4,Report Error,Security,Compliance Tracker,Closed,Yes,58,Unclear SOP,Corrected report logic,Yes,Production Support
+INC-011,2026-03-24T14:00:00,2026-03-25,P3,Audit Evidence Missing,Training,Training Portal,In Progress,Yes,23,Data sync delay,Corrected report logic,No,Business Analyst
+INC-012,2026-06-07T19:00:00,2026-06-09,P3,Data Quality,Training,Compliance Tracker,Closed,Yes,36,Configuration drift,Refreshed data sync,Yes,IAM Specialist
+INC-013,2026-05-11T09:00:00,2026-05-11,P2,User Training,Operations,Operations Dashboard,Closed,Yes,13,Change release defect,Escalated to support team,No,Data Analyst
+INC-014,2026-02-01T09:00:00,2026-02-04,P3,User Training,Security,Compliance Tracker,Resolved,No,74,User error,Published KB article,Yes,Data Analyst
+INC-015,2026-03-27T11:00:00,2026-03-29,P4,Integration Issue,IT Support,Contract Review Queue,Closed,Yes,59,User error,Escalated to support team,No,Operations Lead
+INC-016,2026-05-25T07:00:00,2026-05-27,P4,Workflow Failure,Security,Reporting Data Mart,In Progress,Yes,61,Report logic defect,Refreshed data sync,Yes,Operations Lead
+INC-017,2026-04-23T19:00:00,2026-04-25,P3,Integration Issue,Training,Agreement Portal,Closed,Yes,37,Unclear SOP,Updated SOP,No,Business Analyst
+INC-018,2026-06-06T17:00:00,2026-06-11,P4,Access Issue,Security,Audit Evidence Library,Closed,Yes,106,Vendor dependency,Updated user role,Yes,IAM Specialist
+INC-019,2026-03-02T15:00:00,2026-03-05,P4,Audit Evidence Missing,Training,Compliance Tracker,Resolved,Yes,74,Permission mapping,Published KB article,Yes,Data Analyst
+INC-020,2026-01-26T08:00:00,2026-01-29,P4,Data Quality,Training,Reporting Data Mart,Resolved,Yes,82,Data sync delay,Published KB article,No,Data Analyst
+INC-021,2026-03-27T08:00:00,2026-03-30,P3,Workflow Failure,Compliance,Operations Dashboard,Closed,Yes,66,Configuration drift,Corrected report logic,No,Data Analyst
+INC-022,2026-03-05T19:00:00,2026-03-06,P3,Data Quality,Customer Success,Training Portal,Resolved,Yes,13,User error,Refreshed data sync,Yes,Production Support
+INC-023,2026-06-01T08:00:00,2026-06-04,P4,Workflow Failure,Operations,Reporting Data Mart,Closed,Yes,82,Unclear SOP,Escalated to support team,No,Data Analyst
+INC-024,2026-06-04T08:00:00,2026-06-07,P3,Workflow Failure,Compliance,Audit Evidence Library,In Progress,Yes,70,Report logic defect,Updated user role,Yes,Operations Lead
+INC-025,2026-05-15T13:00:00,2026-05-16,P3,Report Error,Training,Compliance Tracker,Closed,Yes,23,Configuration drift,Refreshed data sync,Yes,Data Analyst
+INC-026,2026-06-12T07:00:00,2026-06-17,P4,Audit Evidence Missing,Security,Reporting Data Mart,Closed,No,118,Change release defect,Published KB article,Yes,Business Analyst
+INC-027,2026-01-12T19:00:00,2026-01-15,P4,Report Error,Customer Success,Reporting Data Mart,Closed,Yes,60,Data sync delay,Escalated to support team,Yes,Business Analyst
+INC-028,2026-04-08T15:00:00,2026-04-11,P4,Workflow Failure,Law,Access Request Form,Closed,Yes,78,Permission mapping,Published KB article,Yes,Production Support
+INC-029,2026-04-27T08:00:00,2026-04-30,P4,Report Error,Compliance,Operations Dashboard,Closed,Yes,78,Permission mapping,Escalated to support team,Yes,IAM Specialist
+INC-030,2026-06-06T15:00:00,2026-06-08,P2,Workflow Failure,Compliance,Training Portal,Closed,No,55,Report logic defect,Reprocessed workflow item,No,Operations Lead
+INC-031,2026-03-09T09:00:00,2026-03-13,P4,Performance,Security,Training Portal,Closed,Yes,97,Data sync delay,Published KB article,No,IAM Specialist
+INC-032,2026-04-09T14:00:00,2026-04-13,P4,User Training,Sales,Training Portal,Resolved,Yes,82,Vendor dependency,Reprocessed workflow item,Yes,IAM Specialist
+INC-033,2026-03-28T11:00:00,2026-03-31,P3,Access Issue,Finance,Contract Review Queue,Closed,Yes,69,Change release defect,Updated user role,Yes,Operations Lead
+INC-034,2026-04-27T14:00:00,2026-04-28,P1,Report Error,Operations,Contract Review Queue,Closed,No,33,Report logic defect,Updated user role,Yes,Operations Lead
+INC-035,2026-01-18T13:00:00,2026-01-20,P3,Workflow Failure,Finance,Operations Dashboard,Closed,Yes,53,Configuration drift,Escalated to support team,Yes,Data Analyst
+INC-036,2026-01-07T07:00:00,2026-01-08,P4,Data Quality,Security,Contract Review Queue,Closed,Yes,33,Data sync delay,Updated user role,Yes,IAM Specialist
+INC-037,2026-02-09T13:00:00,2026-02-11,P4,Workflow Failure,Training,Agreement Portal,Closed,Yes,42,Configuration drift,Published KB article,Yes,Operations Lead
+INC-038,2026-06-14T18:00:00,2026-06-15,P2,Report Error,Sales,Training Portal,Resolved,Yes,10,Vendor dependency,Corrected report logic,No,Operations Lead
+INC-039,2026-03-16T17:00:00,2026-03-16,P2,Performance,Law,Operations Dashboard,Closed,Yes,4,Report logic defect,Updated SOP,Yes,Operations Lead
+INC-040,2026-05-11T13:00:00,2026-05-12,P2,User Training,IT Support,Compliance Tracker,Resolved,Yes,20,Vendor dependency,Corrected report logic,No,Operations Lead
+INC-041,2026-05-05T19:00:00,2026-05-06,P2,Access Issue,Security,Access Request Form,Closed,Yes,12,Vendor dependency,Published KB article,No,Production Support
+INC-042,2026-05-22T15:00:00,2026-05-24,P3,Report Error,Training,Audit Evidence Library,Resolved,Yes,44,Data sync delay,Corrected report logic,No,Operations Lead
+INC-043,2026-01-19T10:00:00,2026-01-20,P2,Performance,Compliance,Contract Review Queue,Open,Yes,23,Configuration drift,Updated SOP,Yes,Data Analyst
+INC-044,2026-04-03T15:00:00,2026-04-05,P3,Performance,Sales,Agreement Portal,Resolved,Yes,35,Vendor dependency,Corrected report logic,No,IAM Specialist
+INC-045,2026-06-01T17:00:00,2026-06-01,P2,Report Error,IT Support,Compliance Tracker,Resolved,Yes,5,Data sync delay,Escalated to support team,No,Production Support
+INC-046,2026-03-04T18:00:00,2026-03-05,P3,User Training,Security,Compliance Tracker,In Progress,Yes,14,Permission mapping,Escalated to support team,No,Data Analyst
+INC-047,2026-03-03T12:00:00,2026-03-08,P3,User Training,Sales,Agreement Portal,In Progress,No,110,Permission mapping,Published KB article,Yes,Data Analyst
+INC-048,2026-03-18T19:00:00,2026-03-20,P4,Performance,Operations,Operations Dashboard,Closed,Yes,49,Change release defect,Reprocessed workflow item,No,Business Analyst
+INC-049,2026-03-08T09:00:00,2026-03-08,P1,Access Issue,IT Support,Agreement Portal,Closed,Yes,4,Vendor dependency,Reprocessed workflow item,No,IAM Specialist
+INC-050,2026-01-31T10:00:00,2026-02-01,P3,Performance,Sales,Agreement Portal,Closed,Yes,21,Vendor dependency,Updated SOP,No,Data Analyst
+INC-051,2026-01-26T16:00:00,2026-01-26,P2,Access Issue,Security,Compliance Tracker,Resolved,Yes,6,Report logic defect,Reprocessed workflow item,Yes,Data Analyst
+INC-052,2026-03-29T12:00:00,2026-04-01,P3,Workflow Failure,Compliance,Contract Review Queue,In Progress,Yes,61,Change release defect,Corrected report logic,No,Business Analyst
+INC-053,2026-04-06T19:00:00,2026-04-07,P2,Performance,Finance,Operations Dashboard,Closed,Yes,7,Unclear SOP,Refreshed data sync,Yes,Operations Lead
+INC-054,2026-04-06T13:00:00,2026-04-07,P3,Audit Evidence Missing,Training,Operations Dashboard,In Progress,Yes,13,Data sync delay,Reprocessed workflow item,No,Production Support
+INC-055,2026-01-08T07:00:00,2026-01-12,P4,Workflow Failure,Operations,Contract Review Queue,Open,No,108,Data sync delay,Refreshed data sync,No,Data Analyst
+INC-056,2026-02-06T08:00:00,2026-02-09,P4,Access Issue,Compliance,Training Portal,Closed,Yes,83,Vendor dependency,Published KB article,Yes,Data Analyst
+INC-057,2026-02-18T12:00:00,2026-02-21,P3,Access Issue,Law,Access Request Form,Closed,Yes,68,Change release defect,Updated user role,Yes,Data Analyst
+INC-058,2026-02-09T13:00:00,2026-02-11,P2,Integration Issue,IT Support,Reporting Data Mart,Closed,No,35,Change release defect,Corrected report logic,No,Business Analyst
+INC-059,2026-03-28T13:00:00,2026-03-31,P3,Access Issue,Customer Success,Audit Evidence Library,Closed,Yes,69,User error,Refreshed data sync,Yes,Operations Lead
+INC-060,2026-03-14T15:00:00,2026-03-19,P4,Report Error,Compliance,Operations Dashboard,Closed,No,105,Unclear SOP,Escalated to support team,Yes,IAM Specialist
+INC-061,2026-05-30T16:00:00,2026-06-02,P2,Access Issue,Sales,Agreement Portal,Resolved,No,62,User error,Updated user role,No,Production Support
+INC-062,2026-03-30T16:00:00,2026-03-31,P2,Report Error,Compliance,Contract Review Queue,Closed,Yes,14,Unclear SOP,Updated user role,Yes,Data Analyst
+INC-063,2026-06-04T08:00:00,2026-06-06,P3,Audit Evidence Missing,IT Support,Compliance Tracker,Closed,Yes,62,Unclear SOP,Refreshed data sync,No,Operations Lead
+INC-064,2026-04-11T11:00:00,2026-04-16,P4,Integration Issue,Finance,Compliance Tracker,Closed,Yes,113,User error,Updated SOP,No,Data Analyst
+INC-065,2026-02-10T12:00:00,2026-02-11,P4,User Training,Customer Success,Agreement Portal,Resolved,Yes,35,User error,Updated SOP,Yes,IAM Specialist
+INC-066,2026-02-01T18:00:00,2026-02-02,P1,Audit Evidence Missing,Security,Audit Evidence Library,Closed,Yes,7,Data sync delay,Reprocessed workflow item,No,Business Analyst
+INC-067,2026-03-03T09:00:00,2026-03-03,P3,Performance,Sales,Contract Review Queue,Resolved,Yes,13,Vendor dependency,Refreshed data sync,No,Business Analyst
+INC-068,2026-01-28T12:00:00,2026-01-30,P3,Report Error,Security,Compliance Tracker,Open,Yes,39,Unclear SOP,Refreshed data sync,No,Data Analyst
+INC-069,2026-05-26T18:00:00,2026-05-28,P4,Access Issue,Security,Reporting Data Mart,In Progress,Yes,36,Unclear SOP,Updated user role,No,IAM Specialist
+INC-070,2026-06-14T16:00:00,2026-06-16,P3,Workflow Failure,Customer Success,Contract Review Queue,Resolved,Yes,52,Vendor dependency,Published KB article,No,IAM Specialist
+INC-071,2026-01-28T17:00:00,2026-01-29,P3,Access Issue,Operations,Reporting Data Mart,Closed,Yes,23,User error,Reprocessed workflow item,Yes,Production Support
+INC-072,2026-02-12T19:00:00,2026-02-17,P4,Data Quality,Training,Agreement Portal,Closed,Yes,120,Vendor dependency,Escalated to support team,No,Data Analyst
+INC-073,2026-05-31T10:00:00,2026-06-02,P3,Report Error,Sales,Reporting Data Mart,In Progress,Yes,48,Configuration drift,Refreshed data sync,No,Operations Lead
+INC-074,2026-01-15T13:00:00,2026-01-16,P2,Performance,IT Support,Contract Review Queue,In Progress,Yes,24,Vendor dependency,Escalated to support team,Yes,IAM Specialist
+INC-075,2026-05-18T14:00:00,2026-05-20,P4,Report Error,Sales,Contract Review Queue,Closed,Yes,43,Data sync delay,Reprocessed workflow item,Yes,Business Analyst
+INC-076,2026-04-03T13:00:00,2026-04-04,P3,Integration Issue,Compliance,Training Portal,Open,Yes,23,Unclear SOP,Updated SOP,Yes,Data Analyst
+INC-077,2026-03-14T12:00:00,2026-03-14,P1,Workflow Failure,Law,Compliance Tracker,Resolved,Yes,5,Change release defect,Reprocessed workflow item,No,IAM Specialist
+INC-078,2026-04-21T16:00:00,2026-04-24,P3,User Training,Finance,Compliance Tracker,Open,Yes,59,Vendor dependency,Refreshed data sync,No,Business Analyst
+INC-079,2026-05-30T07:00:00,2026-05-30,P2,Audit Evidence Missing,Finance,Audit Evidence Library,Closed,Yes,5,Report logic defect,Corrected report logic,No,Business Analyst
+INC-080,2026-04-16T17:00:00,2026-04-20,P4,Audit Evidence Missing,Compliance,Reporting Data Mart,Closed,Yes,100,Unclear SOP,Corrected report logic,Yes,IAM Specialist
+INC-081,2026-01-28T11:00:00,2026-01-28,P1,Data Quality,Operations,Training Portal,Closed,Yes,4,Permission mapping,Published KB article,No,Operations Lead
+INC-082,2026-06-07T19:00:00,2026-06-08,P1,Integration Issue,IT Support,Reporting Data Mart,Resolved,Yes,5,Change release defect,Corrected report logic,No,Business Analyst
+INC-083,2026-04-16T16:00:00,2026-04-17,P2,Performance,Operations,Contract Review Queue,Closed,Yes,21,Unclear SOP,Corrected report logic,No,IAM Specialist
+INC-084,2026-03-12T17:00:00,2026-03-17,P4,Access Issue,Security,Audit Evidence Library,Closed,No,115,Permission mapping,Updated SOP,No,IAM Specialist
+INC-085,2026-03-12T13:00:00,2026-03-14,P3,Data Quality,Training,Reporting Data Mart,Closed,Yes,58,Unclear SOP,Escalated to support team,Yes,Operations Lead
+INC-086,2026-05-27T09:00:00,2026-05-29,P3,User Training,Sales,Operations Dashboard,Resolved,Yes,60,Report logic defect,Published KB article,No,IAM Specialist
+INC-087,2026-04-10T11:00:00,2026-04-11,P3,Workflow Failure,Customer Success,Operations Dashboard,Closed,Yes,15,Vendor dependency,Escalated to support team,Yes,Production Support
+INC-088,2026-02-12T09:00:00,2026-02-17,P4,Report Error,Sales,Reporting Data Mart,Resolved,Yes,115,Configuration drift,Corrected report logic,No,Production Support
+INC-089,2026-04-30T11:00:00,2026-05-01,P2,Report Error,Security,Training Portal,Closed,Yes,19,Change release defect,Published KB article,Yes,Business Analyst
+INC-090,2026-02-25T18:00:00,2026-02-26,P3,Access Issue,Law,Operations Dashboard,Closed,Yes,24,Unclear SOP,Corrected report logic,Yes,Data Analyst
+INC-091,2026-05-13T16:00:00,2026-05-16,P3,Audit Evidence Missing,Training,Audit Evidence Library,Closed,Yes,72,Configuration drift,Corrected report logic,No,Data Analyst
+INC-092,2026-04-06T19:00:00,2026-04-07,P2,Data Quality,Finance,Compliance Tracker,In Progress,No,22,Permission mapping,Published KB article,No,IAM Specialist
+INC-093,2026-05-21T16:00:00,2026-05-22,P1,Workflow Failure,Security,Reporting Data Mart,Resolved,No,15,Report logic defect,Published KB article,No,Operations Lead
+INC-094,2026-01-07T11:00:00,2026-01-09,P3,Report Error,Security,Contract Review Queue,Closed,Yes,50,Data sync delay,Corrected report logic,Yes,Production Support
+INC-095,2026-05-12T10:00:00,2026-05-14,P3,Performance,Compliance,Agreement Portal,Closed,Yes,57,User error,Updated SOP,No,IAM Specialist
+INC-096,2026-03-06T07:00:00,2026-03-06,P1,Report Error,Sales,Contract Review Queue,Closed,Yes,2,Data sync delay,Corrected report logic,No,Data Analyst
+INC-097,2026-03-21T11:00:00,2026-03-24,P3,User Training,IT Support,Training Portal,Closed,Yes,66,Data sync delay,Reprocessed workflow item,No,Production Support
+INC-098,2026-01-07T09:00:00,2026-01-09,P3,Workflow Failure,IT Support,Audit Evidence Library,Resolved,Yes,51,Vendor dependency,Published KB article,No,IAM Specialist
+INC-099,2026-04-13T18:00:00,2026-04-18,P4,Access Issue,Compliance,Contract Review Queue,Closed,Yes,113,Change release defect,Reprocessed workflow item,No,Data Analyst
+INC-100,2026-02-20T16:00:00,2026-02-22,P3,Workflow Failure,Security,Reporting Data Mart,Open,Yes,42,Report logic defect,Updated SOP,Yes,Business Analyst
+INC-101,2026-06-01T18:00:00,2026-06-05,P3,Workflow Failure,Security,Operations Dashboard,Closed,No,94,Vendor dependency,Refreshed data sync,No,Business Analyst
+INC-102,2026-06-10T07:00:00,2026-06-11,P1,Audit Evidence Missing,IT Support,Operations Dashboard,Resolved,No,22,Report logic defect,Updated user role,No,Business Analyst
+INC-103,2026-04-11T13:00:00,2026-04-13,P4,Audit Evidence Missing,Customer Success,Audit Evidence Library,In Progress,Yes,35,Change release defect,Updated SOP,No,Production Support
+INC-104,2026-04-18T13:00:00,2026-04-18,P1,Performance,Training,Operations Dashboard,Closed,Yes,2,Change release defect,Corrected report logic,Yes,Production Support
+INC-105,2026-03-03T14:00:00,2026-03-05,P3,Workflow Failure,Sales,Operations Dashboard,Open,Yes,57,Unclear SOP,Reprocessed workflow item,No,IAM Specialist
+INC-106,2026-05-25T15:00:00,2026-05-26,P3,Integration Issue,Sales,Access Request Form,Closed,Yes,20,User error,Updated user role,No,Data Analyst
+INC-107,2026-03-01T14:00:00,2026-03-04,P4,Access Issue,Sales,Reporting Data Mart,Closed,Yes,77,Configuration drift,Published KB article,Yes,Production Support
+INC-108,2026-05-26T13:00:00,2026-05-31,P4,Report Error,Sales,Training Portal,Closed,Yes,117,Unclear SOP,Escalated to support team,No,Data Analyst
+INC-109,2026-06-09T18:00:00,2026-06-11,P4,Report Error,Security,Access Request Form,Closed,Yes,41,Unclear SOP,Updated SOP,No,Business Analyst
+INC-110,2026-03-01T10:00:00,2026-03-01,P2,Report Error,Training,Audit Evidence Library,Closed,Yes,8,Unclear SOP,Escalated to support team,No,Business Analyst
+INC-111,2026-04-21T17:00:00,2026-04-22,P4,Workflow Failure,Finance,Training Portal,In Progress,Yes,25,Permission mapping,Refreshed data sync,Yes,Operations Lead
+INC-112,2026-03-19T17:00:00,2026-03-22,P3,Access Issue,IT Support,Reporting Data Mart,In Progress,Yes,60,User error,Updated SOP,No,Data Analyst
+INC-113,2026-03-06T15:00:00,2026-03-09,P4,Integration Issue,Security,Audit Evidence Library,Closed,Yes,72,Permission mapping,Updated user role,No,Operations Lead
+INC-114,2026-06-12T19:00:00,2026-06-17,P4,User Training,Training,Operations Dashboard,Closed,Yes,114,User error,Corrected report logic,No,Production Support
+INC-115,2026-02-21T09:00:00,2026-02-25,P4,Performance,Compliance,Compliance Tracker,Closed,Yes,95,Report logic defect,Updated user role,Yes,Operations Lead
+INC-116,2026-01-15T09:00:00,2026-01-19,P4,User Training,Sales,Audit Evidence Library,Closed,Yes,97,Configuration drift,Escalated to support team,Yes,Business Analyst
+INC-117,2026-02-14T13:00:00,2026-02-17,P3,User Training,IT Support,Audit Evidence Library,Resolved,Yes,68,Change release defect,Escalated to support team,No,Production Support
+INC-118,2026-02-03T17:00:00,2026-02-06,P3,Integration Issue,Sales,Training Portal,Resolved,Yes,55,Report logic defect,Updated user role,No,IAM Specialist
+INC-119,2026-05-16T19:00:00,2026-05-17,P3,Workflow Failure,Sales,Compliance Tracker,Closed,Yes,24,Permission mapping,Updated SOP,Yes,Operations Lead
+INC-120,2026-04-23T08:00:00,2026-04-24,P2,Report Error,Finance,Reporting Data Mart,Closed,Yes,24,Permission mapping,Updated user role,Yes,Operations Lead

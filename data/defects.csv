@@ -1,0 +1,12 @@
+defect_id,change_id,test_case_id,opened_date,severity,status,owner,root_cause,resolution_summary
+DEF-001,CHG-018,UAT-025,2026-05-14,High,Closed,Compliance Analyst,Role mapping error,Added user guidance
+DEF-002,CHG-037,UAT-036,2026-02-19,High,Closed,Operations Lead,Report filter logic,Updated acceptance logic
+DEF-003,CHG-039,UAT-038,2026-05-12,High,Fixed,Business Analyst,Training gap,Updated report calculation
+DEF-004,CHG-074,UAT-059,2026-02-18,Medium,In Progress,Business Analyst,Role mapping error,Added user guidance
+DEF-005,CHG-089,UAT-061,2026-04-02,Low,Open,Developer,Documentation gap,Updated report calculation
+DEF-006,CHG-064,UAT-074,2026-04-27,High,Fixed,Operations Lead,Data mismatch,Updated report calculation
+DEF-007,CHG-050,UAT-079,2026-03-04,Critical,Open,Production Support,Report filter logic,Added user guidance
+DEF-008,CHG-002,UAT-083,2026-06-25,High,In Progress,Operations Lead,Data mismatch,Updated acceptance logic
+DEF-009,CHG-049,UAT-102,2026-03-05,Medium,Closed,Production Support,Role mapping error,Re-ran test evidence
+DEF-010,CHG-054,UAT-109,2026-02-24,High,Fixed,Operations Lead,Missing field validation,Added user guidance
+DEF-011,CHG-053,UAT-141,2026-06-24,High,In Progress,Developer,Data mismatch,Added user guidance

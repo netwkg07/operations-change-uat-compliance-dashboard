@@ -1,0 +1,7 @@
+kpi_name,target,definition
+Change Completion Rate,75%,Implemented changes divided by all non-rejected changes
+UAT Pass Rate,85%,Passed or retest-passed UAT cases divided by completed UAT cases
+SLA Compliance,90%,Incidents resolved within service level agreement
+Audit Evidence Complete,95%,Audit records with complete or not-required evidence
+Agreement Cycle Time,<= 10 days,Average cycle time for approved/executed agreements
+Training Completion,90%,Completed training records divided by assigned attendance records

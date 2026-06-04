@@ -1,0 +1,101 @@
+attendance_id,session_date,module,business_area,attendee_role,completed,quiz_score,feedback_score
+TRN-001,2026-04-12,Change Intake SOP,Operations,Manager,No,73,4.1
+TRN-002,2026-05-15,Change Intake SOP,IT Support,Business Analyst,Yes,84,4.7
+TRN-003,2026-05-24,Compliance Checklist,Customer Success,Manager,No,89,4.5
+TRN-004,2026-04-12,Change Intake SOP,Customer Success,Compliance Analyst,No,93,4.9
+TRN-005,2026-06-11,Agreement Review Workflow,Compliance,Business Analyst,Yes,95,4.5
+TRN-006,2026-04-11,Change Intake SOP,Sales,Reviewer,No,82,3.6
+TRN-007,2026-04-02,UAT Evidence Capture,Law,Support Specialist,Yes,97,3.8
+TRN-008,2026-04-19,Compliance Checklist,Operations,Manager,Yes,90,3.7
+TRN-009,2026-04-08,Compliance Checklist,Security,Manager,Yes,79,4.9
+TRN-010,2026-05-17,UAT Evidence Capture,IT Support,Manager,Yes,81,4.3
+TRN-011,2026-05-02,Compliance Checklist,Security,Support Specialist,Yes,89,4.1
+TRN-012,2026-06-05,Compliance Checklist,IT Support,Reviewer,Yes,90,4.1
+TRN-013,2026-03-06,Agreement Review Workflow,IT Support,Support Specialist,Yes,90,4.5
+TRN-014,2026-03-20,Compliance Checklist,Training,Manager,Yes,72,3.9
+TRN-015,2026-04-25,Change Intake SOP,Customer Success,Compliance Analyst,Yes,74,4.5
+TRN-016,2026-04-08,UAT Evidence Capture,Training,Support Specialist,Yes,71,4.3
+TRN-017,2026-03-06,Agreement Review Workflow,Sales,Reviewer,Yes,73,4.2
+TRN-018,2026-06-01,Agreement Review Workflow,Operations,Compliance Analyst,Yes,72,4.7
+TRN-019,2026-03-03,Change Intake SOP,Customer Success,Business Analyst,Yes,96,4.1
+TRN-020,2026-03-11,Compliance Checklist,Operations,Compliance Analyst,Yes,84,4.6
+TRN-021,2026-04-27,Agreement Review Workflow,Operations,Compliance Analyst,No,97,4.7
+TRN-022,2026-03-28,UAT Evidence Capture,Sales,Manager,No,78,4.8
+TRN-023,2026-03-14,Compliance Checklist,Training,Operations Analyst,Yes,73,3.5
+TRN-024,2026-05-23,Compliance Checklist,Customer Success,Manager,Yes,91,4.9
+TRN-025,2026-05-17,Dashboard Reporting,Customer Success,Compliance Analyst,Yes,89,4.0
+TRN-026,2026-05-26,Dashboard Reporting,Security,Compliance Analyst,Yes,74,3.5
+TRN-027,2026-03-15,Change Intake SOP,Law,Operations Analyst,Yes,90,3.7
+TRN-028,2026-03-31,Compliance Checklist,Training,Business Analyst,Yes,94,4.2
+TRN-029,2026-04-30,Compliance Checklist,Finance,Operations Analyst,Yes,74,4.6
+TRN-030,2026-04-26,Compliance Checklist,Customer Success,Operations Analyst,Yes,88,3.9
+TRN-031,2026-04-07,Agreement Review Workflow,Security,Operations Analyst,Yes,73,4.4
+TRN-032,2026-05-31,Compliance Checklist,Security,Support Specialist,Yes,89,4.6
+TRN-033,2026-04-07,Change Intake SOP,Customer Success,Support Specialist,Yes,88,4.6
+TRN-034,2026-05-26,Compliance Checklist,Law,Manager,Yes,70,4.1
+TRN-035,2026-04-10,Agreement Review Workflow,Sales,Compliance Analyst,Yes,83,4.8
+TRN-036,2026-03-15,Compliance Checklist,IT Support,Support Specialist,Yes,70,3.7
+TRN-037,2026-06-01,UAT Evidence Capture,Customer Success,Compliance Analyst,Yes,86,3.8
+TRN-038,2026-05-27,Incident Escalation,Customer Success,Business Analyst,Yes,93,4.6
+TRN-039,2026-04-23,Dashboard Reporting,IT Support,Support Specialist,Yes,97,3.7
+TRN-040,2026-03-27,Incident Escalation,Sales,Manager,Yes,75,3.8
+TRN-041,2026-05-17,Compliance Checklist,Sales,Support Specialist,No,85,4.0
+TRN-042,2026-03-27,Agreement Review Workflow,Finance,Operations Analyst,Yes,78,4.0
+TRN-043,2026-03-21,UAT Evidence Capture,Training,Operations Analyst,Yes,80,4.1
+TRN-044,2026-05-19,UAT Evidence Capture,Sales,Reviewer,Yes,78,5.0
+TRN-045,2026-06-09,Incident Escalation,Finance,Reviewer,Yes,74,4.8
+TRN-046,2026-05-05,Agreement Review Workflow,Sales,Manager,Yes,100,4.2
+TRN-047,2026-04-28,Change Intake SOP,Sales,Reviewer,Yes,97,4.9
+TRN-048,2026-06-14,Agreement Review Workflow,Finance,Reviewer,Yes,90,3.7
+TRN-049,2026-03-27,Incident Escalation,Compliance,Manager,Yes,84,4.6
+TRN-050,2026-05-03,Dashboard Reporting,Sales,Business Analyst,Yes,80,4.7
+TRN-051,2026-03-16,UAT Evidence Capture,Customer Success,Support Specialist,Yes,70,3.9
+TRN-052,2026-06-12,Compliance Checklist,IT Support,Compliance Analyst,Yes,72,3.9
+TRN-053,2026-05-31,Compliance Checklist,IT Support,Manager,Yes,74,4.6
+TRN-054,2026-05-07,Compliance Checklist,Law,Business Analyst,Yes,83,4.9
+TRN-055,2026-04-28,Agreement Review Workflow,IT Support,Operations Analyst,Yes,94,3.5
+TRN-056,2026-06-12,Agreement Review Workflow,Sales,Operations Analyst,Yes,82,5.0
+TRN-057,2026-03-22,Compliance Checklist,Finance,Support Specialist,Yes,91,4.9
+TRN-058,2026-03-20,Agreement Review Workflow,Finance,Manager,No,95,4.5
+TRN-059,2026-05-06,Incident Escalation,Security,Support Specialist,Yes,92,4.3
+TRN-060,2026-04-08,Dashboard Reporting,IT Support,Compliance Analyst,Yes,78,4.9
+TRN-061,2026-05-18,UAT Evidence Capture,Security,Support Specialist,Yes,98,4.3
+TRN-062,2026-06-09,Agreement Review Workflow,Customer Success,Manager,Yes,95,4.7
+TRN-063,2026-04-21,UAT Evidence Capture,Operations,Operations Analyst,Yes,80,4.1
+TRN-064,2026-06-01,Dashboard Reporting,Compliance,Reviewer,No,79,3.8
+TRN-065,2026-05-05,Agreement Review Workflow,Operations,Reviewer,Yes,90,3.7
+TRN-066,2026-03-04,Agreement Review Workflow,Operations,Business Analyst,Yes,79,4.6
+TRN-067,2026-05-04,Change Intake SOP,Finance,Compliance Analyst,Yes,86,4.0
+TRN-068,2026-03-07,Dashboard Reporting,Sales,Support Specialist,Yes,93,3.5
+TRN-069,2026-04-13,UAT Evidence Capture,Training,Reviewer,Yes,79,3.9
+TRN-070,2026-06-09,Dashboard Reporting,Compliance,Manager,Yes,93,3.9
+TRN-071,2026-04-11,Agreement Review Workflow,Law,Compliance Analyst,Yes,74,4.6
+TRN-072,2026-06-15,Compliance Checklist,Sales,Operations Analyst,Yes,98,3.7
+TRN-073,2026-03-28,Compliance Checklist,Sales,Compliance Analyst,Yes,82,4.4
+TRN-074,2026-05-06,Compliance Checklist,Operations,Reviewer,Yes,83,5.0
+TRN-075,2026-05-28,Compliance Checklist,Security,Business Analyst,Yes,74,4.2
+TRN-076,2026-04-28,UAT Evidence Capture,Training,Reviewer,Yes,76,4.2
+TRN-077,2026-03-05,Dashboard Reporting,Compliance,Reviewer,Yes,100,3.7
+TRN-078,2026-06-18,Compliance Checklist,Sales,Operations Analyst,Yes,79,3.6
+TRN-079,2026-03-20,Change Intake SOP,IT Support,Compliance Analyst,No,79,3.9
+TRN-080,2026-03-04,UAT Evidence Capture,Compliance,Reviewer,Yes,99,4.8
+TRN-081,2026-04-06,UAT Evidence Capture,Compliance,Manager,Yes,73,4.3
+TRN-082,2026-03-09,Change Intake SOP,Security,Support Specialist,Yes,88,4.2
+TRN-083,2026-04-13,Compliance Checklist,Customer Success,Manager,Yes,74,4.6
+TRN-084,2026-05-04,Dashboard Reporting,Customer Success,Support Specialist,Yes,74,4.8
+TRN-085,2026-04-11,Change Intake SOP,Security,Support Specialist,Yes,82,4.0
+TRN-086,2026-03-06,Dashboard Reporting,Customer Success,Manager,Yes,72,4.8
+TRN-087,2026-05-30,Change Intake SOP,Operations,Reviewer,Yes,90,4.3
+TRN-088,2026-03-25,Agreement Review Workflow,Training,Reviewer,Yes,100,4.4
+TRN-089,2026-03-25,Compliance Checklist,Training,Operations Analyst,Yes,99,4.3
+TRN-090,2026-03-03,Incident Escalation,Law,Business Analyst,Yes,96,4.8
+TRN-091,2026-04-26,Change Intake SOP,Training,Reviewer,Yes,88,3.6
+TRN-092,2026-06-19,Change Intake SOP,IT Support,Support Specialist,Yes,70,4.8
+TRN-093,2026-04-10,Compliance Checklist,Operations,Operations Analyst,Yes,73,4.3
+TRN-094,2026-04-06,UAT Evidence Capture,Compliance,Compliance Analyst,Yes,74,4.0
+TRN-095,2026-04-22,Dashboard Reporting,Compliance,Operations Analyst,Yes,80,3.8
+TRN-096,2026-05-31,Change Intake SOP,Operations,Support Specialist,Yes,74,4.1
+TRN-097,2026-04-11,Incident Escalation,Security,Operations Analyst,Yes,77,4.6
+TRN-098,2026-05-15,UAT Evidence Capture,Customer Success,Reviewer,Yes,82,4.9
+TRN-099,2026-04-04,Change Intake SOP,IT Support,Support Specialist,Yes,72,4.2
+TRN-100,2026-04-22,Dashboard Reporting,Law,Operations Analyst,Yes,100,4.4

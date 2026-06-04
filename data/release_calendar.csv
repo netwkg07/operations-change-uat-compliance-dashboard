@@ -1,0 +1,15 @@
+release_id,release_window,release_theme,planned_changes,high_risk_changes,release_owner,status
+REL-001,2026-02-15,Compliance Updates,6,1,Production Support,Released
+REL-002,2026-03-01,Contract Workflow,4,1,Business Analyst,Approved
+REL-003,2026-03-15,Dashboard Enhancements,6,3,Compliance Analyst,Planned
+REL-004,2026-03-29,Contract Workflow,12,2,Business Analyst,Planned
+REL-005,2026-04-12,Contract Workflow,7,2,Compliance Analyst,Deferred
+REL-006,2026-04-26,UAT Remediation,6,2,Operations Lead,Planned
+REL-007,2026-05-10,Reporting Improvements,12,0,Production Support,Planned
+REL-008,2026-05-24,UAT Remediation,4,1,Production Support,Released
+REL-009,2026-06-07,Dashboard Enhancements,12,2,Production Support,Released
+REL-010,2026-06-21,UAT Remediation,10,2,Business Analyst,Released
+REL-011,2026-07-05,Access Control,8,1,Compliance Analyst,Deferred
+REL-012,2026-07-19,Access Control,3,1,Operations Lead,Released
+REL-013,2026-08-02,Compliance Updates,3,1,Compliance Analyst,Released
+REL-014,2026-08-16,UAT Remediation,10,3,Operations Lead,Released

@@ -1,0 +1,76 @@
+agreement_id,submitted_date,target_completion_date,completed_date,agreement_type,business_area,status,risk_level,review_owner,cycle_time_days,missing_fields,audit_evidence_complete,notes
+AGR-001,2026-03-10,2026-03-22,,NDA,Law,Submitted,Medium,Operations Lead,,3,Yes,Requires compliance clause check
+AGR-002,2026-02-04,2026-03-04,,Data Processing Agreement,Finance,Submitted,High,Business Analyst,,0,Yes,Standard review
+AGR-003,2026-04-06,2026-05-06,,Policy Acknowledgement,Compliance,Legal Review,Medium,Finance Reviewer,,3,Yes,No exceptions noted
+AGR-004,2026-01-12,2026-01-24,,Service Agreement,Customer Success,Legal Review,Medium,Business Analyst,,2,No,Pending stakeholder response
+AGR-005,2026-03-22,2026-03-27,,Data Processing Agreement,Operations,Returned for Revision,Low,Law Ops Lead,,0,Yes,Requires compliance clause check
+AGR-006,2026-05-22,2026-06-05,2026-06-09,Service Agreement,Customer Success,Executed,High,Finance Reviewer,18,1,Yes,No exceptions noted
+AGR-007,2026-05-16,2026-05-28,,Data Processing Agreement,Compliance,Legal Review,Low,Compliance Analyst,,5,Yes,Standard review
+AGR-008,2026-05-25,2026-06-01,2026-06-09,NDA,Customer Success,Approved,Low,Law Ops Lead,15,1,Yes,Requires compliance clause check
+AGR-009,2026-03-30,2026-04-24,,Service Agreement,Finance,Legal Review,Low,Law Ops Lead,,1,Yes,Requires compliance clause check
+AGR-010,2026-03-30,2026-04-26,2026-04-19,Data Processing Agreement,Sales,Approved,Medium,Finance Reviewer,20,2,No,Pending stakeholder response
+AGR-011,2026-01-06,2026-01-18,,Policy Acknowledgement,Customer Success,Compliance Review,Medium,Finance Reviewer,,2,Yes,No exceptions noted
+AGR-012,2026-03-30,2026-04-15,,Customer Addendum,Compliance,Finance Review,Medium,Law Ops Lead,,1,Yes,Standard review
+AGR-013,2026-03-17,2026-03-28,2026-03-22,NDA,Customer Success,Executed,High,Law Ops Lead,5,5,Yes,Standard review
+AGR-014,2026-05-14,2026-06-06,2026-05-15,Statement of Work,Operations,Executed,Low,Law Ops Lead,1,4,Yes,Finance approval required
+AGR-015,2026-05-05,2026-05-17,,Customer Addendum,Operations,Finance Review,High,Finance Reviewer,,1,Yes,Finance approval required
+AGR-016,2026-01-28,2026-02-02,,Policy Acknowledgement,Sales,Finance Review,High,Business Analyst,,5,Yes,Finance approval required
+AGR-017,2026-02-09,2026-03-04,,Data Processing Agreement,Customer Success,Legal Review,High,Compliance Analyst,,5,Yes,Expedited leadership request
+AGR-018,2026-01-15,2026-01-27,2026-01-23,Vendor Agreement,Compliance,Executed,Medium,Law Ops Lead,8,5,Yes,Expedited leadership request
+AGR-019,2026-04-14,2026-04-20,2026-04-30,Vendor Agreement,Customer Success,Executed,Medium,Business Analyst,16,5,Yes,No exceptions noted
+AGR-020,2026-03-13,2026-03-23,2026-04-01,Statement of Work,Customer Success,Approved,Medium,Business Analyst,19,5,No,Standard review
+AGR-021,2026-05-17,2026-05-29,,Data Processing Agreement,Law,Finance Review,Medium,Finance Reviewer,,3,Yes,Finance approval required
+AGR-022,2026-01-06,2026-01-25,2026-01-23,Service Agreement,Sales,Executed,Low,Finance Reviewer,17,1,Yes,Pending stakeholder response
+AGR-023,2026-04-07,2026-04-15,2026-04-27,Policy Acknowledgement,Sales,Approved,Medium,Finance Reviewer,20,5,Yes,No exceptions noted
+AGR-024,2026-05-07,2026-05-17,,Policy Acknowledgement,Law,Legal Review,Low,Law Ops Lead,,1,Yes,Pending stakeholder response
+AGR-025,2026-02-08,2026-03-03,,Service Agreement,Finance,Submitted,Low,Compliance Analyst,,4,No,Finance approval required
+AGR-026,2026-05-29,2026-06-26,2026-05-30,Policy Acknowledgement,Compliance,Executed,Critical,Compliance Analyst,1,3,Yes,Requires compliance clause check
+AGR-027,2026-05-08,2026-05-26,,Data Processing Agreement,Sales,Legal Review,High,Compliance Analyst,,4,Yes,Expedited leadership request
+AGR-028,2026-02-16,2026-03-12,2026-02-27,Data Processing Agreement,Finance,Executed,Low,Operations Lead,11,1,Yes,Pending stakeholder response
+AGR-029,2026-05-18,2026-05-27,2026-06-04,Data Processing Agreement,Finance,Approved,Low,Business Analyst,17,4,Yes,Finance approval required
+AGR-030,2026-05-13,2026-06-08,,Service Agreement,Operations,Legal Review,Medium,Law Ops Lead,,5,Yes,Finance approval required
+AGR-031,2026-04-22,2026-05-19,2026-05-04,Data Processing Agreement,Law,Executed,Low,Operations Lead,12,3,Yes,No exceptions noted
+AGR-032,2026-06-01,2026-06-14,,Statement of Work,Sales,Finance Review,High,Law Ops Lead,,2,Yes,Finance approval required
+AGR-033,2026-04-19,2026-05-16,,Policy Acknowledgement,Finance,Legal Review,Medium,Law Ops Lead,,4,Yes,No exceptions noted
+AGR-034,2026-02-26,2026-03-06,,Service Agreement,Law,Finance Review,Medium,Finance Reviewer,,2,No,Requires compliance clause check
+AGR-035,2026-05-29,2026-06-24,2026-06-10,Statement of Work,Sales,Approved,Medium,Business Analyst,12,3,Yes,Finance approval required
+AGR-036,2026-05-27,2026-06-10,,Data Processing Agreement,Compliance,Compliance Review,High,Operations Lead,,5,Yes,No exceptions noted
+AGR-037,2026-02-04,2026-03-03,,Service Agreement,Finance,Finance Review,Low,Operations Lead,,2,Yes,Finance approval required
+AGR-038,2026-01-18,2026-02-12,,Vendor Agreement,Finance,Finance Review,High,Operations Lead,,4,Yes,Standard review
+AGR-039,2026-03-13,2026-04-06,,Vendor Agreement,Customer Success,Finance Review,Medium,Operations Lead,,4,Yes,Expedited leadership request
+AGR-040,2026-01-19,2026-02-07,2026-01-25,Vendor Agreement,Sales,Approved,High,Business Analyst,6,2,Yes,Finance approval required
+AGR-041,2026-05-15,2026-06-08,2026-06-01,Service Agreement,Customer Success,Approved,Low,Compliance Analyst,17,5,Yes,Pending stakeholder response
+AGR-042,2026-01-27,2026-02-12,2026-02-05,Policy Acknowledgement,Law,Executed,Medium,Compliance Analyst,9,4,Yes,No exceptions noted
+AGR-043,2026-01-22,2026-02-19,2026-01-25,Customer Addendum,Operations,Approved,High,Finance Reviewer,3,2,No,Expedited leadership request
+AGR-044,2026-03-03,2026-03-22,,Statement of Work,Operations,Returned for Revision,Low,Compliance Analyst,,3,Yes,Finance approval required
+AGR-045,2026-01-23,2026-01-31,,Customer Addendum,Operations,Compliance Review,Critical,Business Analyst,,4,Yes,Requires compliance clause check
+AGR-046,2026-04-11,2026-04-23,2026-04-30,Customer Addendum,Compliance,Approved,Critical,Operations Lead,19,5,Yes,Finance approval required
+AGR-047,2026-01-12,2026-01-19,,Statement of Work,Customer Success,Legal Review,High,Compliance Analyst,,5,Yes,Expedited leadership request
+AGR-048,2026-04-20,2026-04-25,2026-05-02,Policy Acknowledgement,Compliance,Approved,Low,Law Ops Lead,12,3,Yes,Expedited leadership request
+AGR-049,2026-01-24,2026-02-13,2026-02-11,NDA,Compliance,Executed,Low,Business Analyst,18,2,Yes,No exceptions noted
+AGR-050,2026-02-22,2026-03-06,2026-03-10,Policy Acknowledgement,Sales,Approved,High,Compliance Analyst,16,1,Yes,Pending stakeholder response
+AGR-051,2026-04-06,2026-04-14,2026-04-11,Vendor Agreement,Customer Success,Executed,Critical,Operations Lead,5,4,Yes,Finance approval required
+AGR-052,2026-01-15,2026-01-30,,Statement of Work,Operations,Finance Review,High,Operations Lead,,1,No,Finance approval required
+AGR-053,2026-03-17,2026-04-09,,Service Agreement,Finance,Legal Review,Medium,Operations Lead,,3,No,Standard review
+AGR-054,2026-05-13,2026-06-08,,Customer Addendum,Sales,Finance Review,Medium,Law Ops Lead,,5,Yes,Expedited leadership request
+AGR-055,2026-01-07,2026-01-24,2026-01-08,Data Processing Agreement,Finance,Approved,Medium,Business Analyst,1,2,Yes,Expedited leadership request
+AGR-056,2026-03-06,2026-03-30,,NDA,Compliance,Finance Review,Low,Operations Lead,,1,Yes,Expedited leadership request
+AGR-057,2026-04-08,2026-04-18,,Data Processing Agreement,Sales,Compliance Review,Critical,Compliance Analyst,,0,Yes,Pending stakeholder response
+AGR-058,2026-05-27,2026-06-07,2026-06-10,Service Agreement,Customer Success,Executed,Low,Law Ops Lead,14,1,Yes,Pending stakeholder response
+AGR-059,2026-05-17,2026-06-16,2026-06-04,Statement of Work,Compliance,Approved,Low,Business Analyst,18,0,Yes,No exceptions noted
+AGR-060,2026-02-15,2026-02-28,,Statement of Work,Customer Success,Legal Review,Low,Finance Reviewer,,2,Yes,Finance approval required
+AGR-061,2026-05-27,2026-06-14,,Vendor Agreement,Compliance,Compliance Review,High,Business Analyst,,1,Yes,No exceptions noted
+AGR-062,2026-05-22,2026-06-05,,NDA,Compliance,Returned for Revision,Medium,Operations Lead,,5,Yes,Standard review
+AGR-063,2026-04-12,2026-05-07,,Service Agreement,Sales,Compliance Review,Medium,Finance Reviewer,,3,Yes,Finance approval required
+AGR-064,2026-04-18,2026-05-03,,Service Agreement,Compliance,Submitted,Medium,Finance Reviewer,,5,Yes,No exceptions noted
+AGR-065,2026-04-16,2026-05-15,2026-04-25,Customer Addendum,Compliance,Executed,High,Business Analyst,9,3,Yes,Pending stakeholder response
+AGR-066,2026-01-10,2026-02-05,2026-01-15,NDA,Customer Success,Approved,High,Law Ops Lead,5,1,Yes,Standard review
+AGR-067,2026-01-29,2026-02-18,2026-02-01,Data Processing Agreement,Finance,Executed,Low,Operations Lead,3,4,Yes,Standard review
+AGR-068,2026-01-31,2026-02-07,2026-02-09,Policy Acknowledgement,Law,Approved,Medium,Compliance Analyst,9,5,Yes,No exceptions noted
+AGR-069,2026-02-06,2026-02-16,2026-02-11,Vendor Agreement,Finance,Approved,Medium,Finance Reviewer,5,3,Yes,Finance approval required
+AGR-070,2026-03-15,2026-04-11,,Data Processing Agreement,Sales,Finance Review,Medium,Operations Lead,,5,Yes,Finance approval required
+AGR-071,2026-04-26,2026-05-18,2026-05-13,NDA,Compliance,Approved,Medium,Compliance Analyst,17,0,Yes,Expedited leadership request
+AGR-072,2026-04-20,2026-04-25,,Vendor Agreement,Operations,Legal Review,High,Compliance Analyst,,2,Yes,Finance approval required
+AGR-073,2026-01-07,2026-01-27,2026-01-23,NDA,Finance,Executed,High,Finance Reviewer,16,4,Yes,Standard review
+AGR-074,2026-05-25,2026-06-16,,Statement of Work,Law,Legal Review,Low,Operations Lead,,3,Yes,Standard review
+AGR-075,2026-04-23,2026-05-23,2026-05-01,Data Processing Agreement,Customer Success,Approved,Medium,Finance Reviewer,8,5,Yes,Expedited leadership request

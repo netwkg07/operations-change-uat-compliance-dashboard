@@ -1,0 +1,31 @@
+risk_id,risk_area,risk_statement,likelihood,impact,risk_score,mitigation_owner,mitigation_plan,status
+RSK-001,Training,UAT coverage gaps may allow defects into production.,2,4,8,Operations Lead,Create SOP update,Closed
+RSK-002,Operations,High-risk change could impact production support volume.,3,1,3,Production Support,Add approval checkpoint,Closed
+RSK-003,Compliance,Data quality gaps may affect leadership reporting.,4,3,12,Training Coordinator,Increase UAT coverage,Open
+RSK-004,Sales,Data quality gaps may affect leadership reporting.,4,4,16,Training Coordinator,Automate data validation,Mitigating
+RSK-005,Sales,Missing training documentation may increase user errors.,2,3,6,Business Analyst,Automate data validation,Mitigating
+RSK-006,Training,Data quality gaps may affect leadership reporting.,3,4,12,Operations Lead,Increase UAT coverage,Mitigating
+RSK-007,Compliance,Incomplete audit evidence may delay compliance review.,4,2,8,Training Coordinator,Add approval checkpoint,Mitigating
+RSK-008,IT Support,Incomplete audit evidence may delay compliance review.,5,1,5,Compliance Analyst,Add approval checkpoint,Mitigating
+RSK-009,Compliance,Manual contract routing may increase cycle time.,5,4,20,Data Analyst,Create SOP update,Closed
+RSK-010,Compliance,Data quality gaps may affect leadership reporting.,3,2,6,IAM Specialist,Automate data validation,Open
+RSK-011,Security,UAT coverage gaps may allow defects into production.,3,2,6,Training Coordinator,Deliver refresher training,Open
+RSK-012,Finance,Data quality gaps may affect leadership reporting.,5,5,25,Law Ops Lead,Increase UAT coverage,Closed
+RSK-013,Law,Incomplete audit evidence may delay compliance review.,3,2,6,Training Coordinator,Deliver refresher training,Mitigating
+RSK-014,Operations,Manual contract routing may increase cycle time.,2,1,2,Compliance Analyst,Deliver refresher training,Open
+RSK-015,Training,Data quality gaps may affect leadership reporting.,4,4,16,Data Analyst,Increase UAT coverage,Open
+RSK-016,Law,Manual contract routing may increase cycle time.,2,3,6,Data Analyst,Create SOP update,Open
+RSK-017,Law,Manual contract routing may increase cycle time.,5,2,10,Law Ops Lead,Create SOP update,Open
+RSK-018,Compliance,Manual contract routing may increase cycle time.,1,3,3,Law Ops Lead,Deliver refresher training,Mitigating
+RSK-019,Law,Data quality gaps may affect leadership reporting.,3,5,15,Data Analyst,Increase UAT coverage,Open
+RSK-020,Compliance,Data quality gaps may affect leadership reporting.,3,4,12,Law Ops Lead,Perform weekly audit sample,Mitigating
+RSK-021,Security,Incomplete audit evidence may delay compliance review.,5,3,15,Business Analyst,Deliver refresher training,Open
+RSK-022,IT Support,Manual contract routing may increase cycle time.,2,4,8,Operations Lead,Increase UAT coverage,Open
+RSK-023,Security,Data quality gaps may affect leadership reporting.,3,4,12,IAM Specialist,Add approval checkpoint,Closed
+RSK-024,Training,High-risk change could impact production support volume.,1,5,5,Production Support,Add approval checkpoint,Mitigating
+RSK-025,IT Support,Incomplete audit evidence may delay compliance review.,4,2,8,IAM Specialist,Perform weekly audit sample,Mitigating
+RSK-026,Compliance,Manual contract routing may increase cycle time.,3,1,3,Operations Lead,Add approval checkpoint,Mitigating
+RSK-027,Operations,Manual contract routing may increase cycle time.,3,4,12,Production Support,Deliver refresher training,Accepted
+RSK-028,Operations,UAT coverage gaps may allow defects into production.,5,3,15,Compliance Analyst,Automate data validation,Mitigating
+RSK-029,Customer Success,Data quality gaps may affect leadership reporting.,2,5,10,Data Analyst,Increase UAT coverage,Open
+RSK-030,Finance,Incomplete audit evidence may delay compliance review.,2,2,4,Data Analyst,Automate data validation,Open
